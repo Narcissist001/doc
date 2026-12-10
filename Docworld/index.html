@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1020">
+  <title>Docworld — Business Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Docworld home">
+        <span class="brand-mark">D</span><span>doc<span class="brand-accent">world</span></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list">
+        <button class="nav-link active" data-page="dashboard"><span>◫</span> Overview</button>
+        <button class="nav-link" data-page="transactions"><span>⇄</span> Transactions</button>
+        <button class="nav-link" data-page="inventory"><span>▦</span> Inventory</button>
+        <button class="nav-link" data-page="employees"><span>♙</span> Employees</button>
+        <button class="nav-link" data-page="documents"><span>▤</span> Documents</button>
+        <button class="nav-link" data-page="customers"><span>♧</span> Customers</button>
+        <button class="nav-link" data-page="suppliers"><span>⌂</span> Suppliers</button>
+        <button class="nav-link" data-page="tasks"><span>✓</span> Tasks</button>
+        <button class="nav-link" data-page="reports"><span>▥</span> Reports</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="storage-card">
+          <div class="storage-icon">✦</div>
+          <strong>Your workspace</strong>
+          <p>Your business, organized in one place.</p>
+        </div>
+        <button class="nav-link" data-page="settings"><span>⚙</span> Settings</button>
+        <div class="profile-mini"><div class="avatar">DW</div><div><strong>Workspace Admin</strong><small>Business owner</small></div><span class="profile-dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="pageCrumb">Overview</strong></div>
+        <div class="top-actions">
+          <span class="live-dot">Workspace active</span>
+          <button class="icon-btn" id="quickAdd" title="Quick add">＋</button>
+          <div class="top-avatar">DW</div>
+        </div>
+      </header>
+      <section class="page-wrap">
+        <div id="pageContent"></div>
+        <footer>© <span id="year"></span> Docworld. All rights reserved. <span>Built for better business.</span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
